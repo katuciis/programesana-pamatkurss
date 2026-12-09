@@ -22,3 +22,5 @@ Autors **Katrīna Brice**
 ## 2.1
 - str ir a; int ir b un float ir c
 - daļskaitļos vajag punktu, nevis komatu, tāpēc ka komats jau ir aizņemts kā elementu atdalītājs
+## Piezīmes 
+___
